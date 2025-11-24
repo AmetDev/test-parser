@@ -1,0 +1,140 @@
+{
+  "url": "https://a-parser.com",
+  "totalWords": 335,
+  "wordsLongerThan3": 219,
+  "uniqueLongWords": 99,
+  "top20Words": [
+    {
+      "word": "a-parser",
+      "count": 43
+    },
+    {
+      "word": "google",
+      "count": 9
+    },
+    {
+      "word": "premium",
+      "count": 9
+    },
+    {
+      "word": "javascript",
+      "count": 5
+    },
+    {
+      "word": "telegram",
+      "count": 5
+    },
+    {
+      "word": "trustpilot",
+      "count": 5
+    },
+    {
+      "word": "member",
+      "count": 5
+    },
+    {
+      "word": "saas",
+      "count": 4
+    },
+    {
+      "word": "unlimited",
+      "count": 4
+    },
+    {
+      "word": "windows",
+      "count": 4
+    },
+    {
+      "word": "linux",
+      "count": 4
+    },
+    {
+      "word": "https",
+      "count": 4
+    },
+    {
+      "word": "macos",
+      "count": 3
+    },
+    {
+      "word": "nodejs",
+      "count": 3
+    },
+    {
+      "word": "http",
+      "count": 3
+    },
+    {
+      "word": "ahrefs",
+      "count": 3
+    },
+    {
+      "word": "instagram",
+      "count": 3
+    },
+    {
+      "word": "lite",
+      "count": 3
+    },
+    {
+      "word": "festival11",
+      "count": 3
+    },
+    {
+      "word": "docs",
+      "count": 3
+    }
+  ],
+  "examples": [
+    "a-parser",
+    "a-parser",
+    "english",
+    "toggle",
+    "menu",
+    "chatgpt",
+    "perplexity",
+    "google",
+    "saas",
+    "javascript",
+    "unlimited",
+    "premium",
+    "premium",
+    "premium",
+    "youtube",
+    "a-parser",
+    "3700",
+    "english",
+    "a-parser",
+    "a-parser",
+    "saas",
+    "windows",
+    "linux",
+    "macos",
+    "docker",
+    "telegram",
+    "3700",
+    "javascript",
+    "nodejs",
+    "10000",
+    "http",
+    "socks",
+    "windows",
+    "linux",
+    "macos",
+    "a-parser",
+    "excellent",
+    "a-parser",
+    "unlimited",
+    "socks5",
+    "http",
+    "unlimited",
+    "premium",
+    "premium",
+    "premium",
+    "premium",
+    "3000",
+    "a-parser",
+    "a-parser",
+    "keyword"
+  ]
+}

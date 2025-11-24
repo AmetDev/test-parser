@@ -1,0 +1,390 @@
+[
+  {
+    "name": "API::Server::Redis",
+    "description": "Работа с A-Parser через Redis"
+  },
+  {
+    "name": "Check::BackLink",
+    "description": "Проверяет нахождение вашей ссылки(ссылок) по базе ссылок"
+  },
+  {
+    "name": "Check::RosKomNadzor",
+    "description": "Проверка сайта в базе Роскомнадзора"
+  },
+  {
+    "name": "CoinMarketCap::LastPrice",
+    "description": "Парсер магазина CoinMarketCap: название токена, текущую цену в USD"
+  },
+  {
+    "name": "DeepL::Translator",
+    "description": "Переводчик текста через сервис www.deepl.com"
+  },
+  {
+    "name": "GooglePlay::Apps",
+    "description": "Парсер приложений Google Play"
+  },
+  {
+    "name": "HTML::ArticleExtractor",
+    "description": "Парсер статей"
+  },
+  {
+    "name": "HTML::EmailExtractor",
+    "description": "Парсинг e-mail адресов со страниц сайтов"
+  },
+  {
+    "name": "HTML::LinkExtractor",
+    "description": "Парсер внешних и внутренних ссылок с указанного сайта, может ходить по внутренним ссылкам до выбранного уровня"
+  },
+  {
+    "name": "HTML::TextExtractor",
+    "description": "Парсер текстовых блоков"
+  },
+  {
+    "name": "HTML::TextExtractor::LangDetect",
+    "description": "Определение языка страницы, без использования сторонних сервисов"
+  },
+  {
+    "name": "Maps::Google",
+    "description": "Парсер Google карт: наименование организации, адрес и координаты, рейтинг, количество отзывов и ценовая политика, сайт, телефон, фото"
+  },
+  {
+    "name": "Maps::Yandex",
+    "description": "Парсер Yandex карт: наименование организации, адрес и координаты, рейтинг, количество отзывов и ценовая политика, сайт, телефон, фото, соц.сети"
+  },
+  {
+    "name": "Net::Dns",
+    "description": "Парсер резолвит домены в IP адреса"
+  },
+  {
+    "name": "Net::HTTP",
+    "description": "Скачивает указанную страницу, поддерживает многостраничный парсинг"
+  },
+  {
+    "name": "Net::Whois",
+    "description": "Определяет зарегистрирован домен или нет, дату создания домена, а так же дату окончания регистрации"
+  },
+  {
+    "name": "Rank::Ahrefs",
+    "description": "Парсер ahrefs.com"
+  },
+  {
+    "name": "Rank::Ahrefs::KeywordDifficulty",
+    "description": "Сложность ключевых слов, ключевые слова, кол-во ключевых слов"
+  },
+  {
+    "name": "Rank::Ahrefs::KeywordGenerator",
+    "description": "Сбор ключевых слов Ahrefs: идеи ключевых слов, вопросы с ключевыми словами"
+  },
+  {
+    "name": "Rank::Archive",
+    "description": "Парсер даты первого и последнего кэширования сайта в веб архиве"
+  },
+  {
+    "name": "Rank::Bukvarix::Domain",
+    "description": "Сбор ключевых слов по домену из Букварикса: ключевое слово, частотность, позиция"
+  },
+  {
+    "name": "Rank::Bukvarix::Keyword",
+    "description": "Сбор ключевых слов по кейворду из Букварикса: ключевое слово, частотность, позиция"
+  },
+  {
+    "name": "Rank::Cms",
+    "description": "Определяет все популярные форумы, блоги, CMS, гестбуки, вики и множество других типов движков"
+  },
+  {
+    "name": "Rank::Curlie",
+    "description": "Проверка наличия сайта в каталоге Curlie (аналог DMOZ)"
+  },
+  {
+    "name": "Rank::KeysSo",
+    "description": "Парсер keys.so"
+  },
+  {
+    "name": "Rank::Linkpad",
+    "description": "Парсер беклинков и статистики с сервиса linkpad.ru"
+  },
+  {
+    "name": "Rank::MajesticSEO",
+    "description": "Парсер количества бек-линков с сервиса majesticseo.com"
+  },
+  {
+    "name": "Rank::MOZ",
+    "description": "Парсер MOZ"
+  },
+  {
+    "name": "Rank::Mustat",
+    "description": "Оценка трафика на сайте, также стоимость и рейтинг домена"
+  },
+  {
+    "name": "Rank::Social::Signal",
+    "description": "Парсер социальных сигналов"
+  },
+  {
+    "name": "SE::AOL",
+    "description": "Парсинг всех данных с поисковой выдачи AOL: ссылки, анкоры, сниппеты"
+  },
+  {
+    "name": "SE::Aol::Suggest",
+    "description": "Парсер подсказок Aol: кол-во результатов по запросу, подсказки к запросу"
+  },
+  {
+    "name": "SE::Ask",
+    "description": "Парсер американской поисковой выдачи Google через Ask.com: ссылки, анкоры, сниппеты, Related keywords"
+  },
+  {
+    "name": "SE::Baidu",
+    "description": "Парсинг всех данных с поисковой выдачи Baidu: ссылки, анкоры, сниппеты, Related keywords"
+  },
+  {
+    "name": "SE::Bing",
+    "description": "Парсинг всех данных с поисковой выдачи Bing: ссылки, анкоры, сниппеты, Related keywords, Максимальная глубина парсинга"
+  },
+  {
+    "name": "SE::Bing::Images",
+    "description": "Парсер картинок с поисковика Bing"
+  },
+  {
+    "name": "SE::Bing::Position",
+    "description": "Проверка позиций сайта по ключевым словам в Bing: ссылки, список всех позиций"
+  },
+  {
+    "name": "SE::Bing::Suggest",
+    "description": "Парсер подсказок Bing: кол-во результатов по запросу, подсказки к запросу"
+  },
+  {
+    "name": "SE::Bing::Translator",
+    "description": "Переводчик через сервис www.bing.com/translator/"
+  },
+  {
+    "name": "SE::Dogpile",
+    "description": "Парсинг всех данных с поисковой выдачи Dogpile: ссылки, анкоры, сниппеты, Related keywords"
+  },
+  {
+    "name": "SE::Dogpile::Images",
+    "description": "Парсер картинок из Dogpile"
+  },
+  {
+    "name": "SE::DuckDuckGo",
+    "description": "Парсинг всех данных с поисковой выдачи DuckDuckGo: ссылки, анкоры, сниппеты"
+  },
+  {
+    "name": "SE::DuckDuckGo::Images",
+    "description": "Парсер картинок из DuckDuckGo"
+  },
+  {
+    "name": "SE::Google",
+    "description": "Парсинг всех данных с поисковой выдачи Google: ссылки, анкоры, сниппеты, Related keywords, парсинг рекламных блоков. Многопоточность, обход ReCaptcha"
+  },
+  {
+    "name": "SE::Google::ByImage",
+    "description": "Поиск картинок по ссылке"
+  },
+  {
+    "name": "SE::Google::Cache",
+    "description": "Проверка наличия страниц в кеше Google"
+  },
+  {
+    "name": "SE::Google::Compromised",
+    "description": "Проверка наличия надписи This site may be hacked"
+  },
+  {
+    "name": "SE::Google::Images",
+    "description": "Парсер картинок по ключевым словам Google"
+  },
+  {
+    "name": "SE::Google::KeywordPlanner",
+    "description": "Сбор подсказо, ключевых слов, конкуренция, мин. и макс. ставки"
+  },
+  {
+    "name": "SE::Google::Position",
+    "description": "Проверка позиций сайта по ключевым словам в Google: ссылки, список всех позиций"
+  },
+  {
+    "name": "SE::Google::SafeBrowsing",
+    "description": "Проверка домена в блеклисте Google"
+  },
+  {
+    "name": "SE::Google::Suggest",
+    "description": "Парсер подсказок Google: кол-во результатов по запросу, подсказки к запросу, тип запроса"
+  },
+  {
+    "name": "SE::Google::Translate",
+    "description": "Переводчик Google"
+  },
+  {
+    "name": "SE::Google::Trends",
+    "description": "Парсер кейвордов в тренде по версии Google"
+  },
+  {
+    "name": "SE::Google::TrustCheck",
+    "description": "Проверка сайта на trust"
+  },
+  {
+    "name": "SE::MailRu",
+    "description": "Парсинг всех данных с поисковой выдачи MailRu: ссылки, анкоры, сниппеты"
+  },
+  {
+    "name": "SE::MailRu::Position",
+    "description": "Проверка позиций сайта по ключевым словам в MailRu: ссылки, список всех позиций"
+  },
+  {
+    "name": "SE::Rambler",
+    "description": "Парсинг всех данных с поисковой выдачи Rambler: ссылки, анкоры, сниппеты"
+  },
+  {
+    "name": "SE::Seznam",
+    "description": "Парсер чешской поисковой системы seznam.cz: ссылки, анкоры, сниппеты, Related keywords"
+  },
+  {
+    "name": "SE::Startpage",
+    "description": "Парсинг всех данных с поисковой выдачи Startpage: ссылки, анкоры, сниппеты"
+  },
+  {
+    "name": "SE::Yahoo",
+    "description": "Парсинг всех данных с поисковой выдачи Yahoo: ссылки, анкоры, сниппеты, Related keywords, Максимальная глубина парсинга"
+  },
+  {
+    "name": "SE::Yahoo::Suggest",
+    "description": "Парсер подсказок Yahoo: кол-во результатов по запросу, подсказки к запросу"
+  },
+  {
+    "name": "SE::Yandex",
+    "description": "Парсинг всех данных с поисковой выдачи Yandex: ссылки, анкоры, сниппеты, Related keywords, парсинг рекламных блоков. Максимальная глубина парсинга"
+  },
+  {
+    "name": "SE::Yandex::ByImage",
+    "description": "Парсер картинок по ссылке из Yandex"
+  },
+  {
+    "name": "SE::Yandex::Direct",
+    "description": "Количество объявлений по конкретному запросу, title, текст и домен, ссылки, анкоры, теги"
+  },
+  {
+    "name": "SE::Yandex::Direct::Frequency",
+    "description": "Кол-во просмотров"
+  },
+  {
+    "name": "SE::Yandex::Images",
+    "description": "Парсер картинок по ключевым словам Yandex"
+  },
+  {
+    "name": "SE::Yandex::Position",
+    "description": "Проверка позиций сайта по ключевым словам в Yandex: ссылки, список всех позиций"
+  },
+  {
+    "name": "SE::Yandex::Register",
+    "description": "Регистрация аккаунтов в Yandex"
+  },
+  {
+    "name": "SE::Yandex::SafeBrowsing",
+    "description": "Проверка домена в блеклисте Yandex"
+  },
+  {
+    "name": "SE::Yandex::Speller",
+    "description": "Проверка страниц на ошибки в тексте через Яндекс.Спеллер"
+  },
+  {
+    "name": "SE::Yandex::SQI",
+    "description": "Проверка Индекса качества сайта в Яндексе"
+  },
+  {
+    "name": "SE::Yandex::Suggest",
+    "description": "Парсер подсказок Yandex: кол-во результатов по запросу, подсказки к запросу"
+  },
+  {
+    "name": "SE::Yandex::Translate",
+    "description": "Переводчик Yandex"
+  },
+  {
+    "name": "SE::Yandex::WordCraft",
+    "description": "Парсер запросов пользователей и популярных сайтов в поиске Яндекс с Yandex Webmaster WordCraft"
+  },
+  {
+    "name": "SE::Yandex::Wordstat",
+    "description": "Парсер ключевых слов и статистики показов с сервиса wordstat.yandex.ru"
+  },
+  {
+    "name": "SE::Yandex::Wordstat::ByDate",
+    "description": "Парсер статистики показов Yandex WordStat по месяцам или неделям, статистика ключевых слов"
+  },
+  {
+    "name": "SE::Youtube",
+    "description": "Парсинг данных с поисковой выдачи Youtube: ссылки, название, описание, имя пользователя, ссылка на превью картинки, кол-во просмотров, длина видеоролика"
+  },
+  {
+    "name": "SE::Youtube::Suggest",
+    "description": "Парсер подсказок Youtube: подсказки к запросу"
+  },
+  {
+    "name": "SecurityTrails::Domain",
+    "description": "Парсер SecurityTrails"
+  },
+  {
+    "name": "SecurityTrails::Ip",
+    "description": "Собирает домены по IP"
+  },
+  {
+    "name": "SEO::Ping",
+    "description": "Массовая отправка Ping запросов в сервисы поддерживающие Weblog API(Google Blog Search, Feed Burner, Ping-o-Matic и т.п.)"
+  },
+  {
+    "name": "Shop::AliExpress",
+    "description": "Парсер поисковой выдачи Shop::AliExpress"
+  },
+  {
+    "name": "Shop::Amazon",
+    "description": "Парсер поисковой выдачи amazon.com"
+  },
+  {
+    "name": "Shop::eBay",
+    "description": "Парсер поисковой выдачи Ebay"
+  },
+  {
+    "name": "Shop::Wildberries::ProductInfo",
+    "description": "Парсер страницы товара Wildberries"
+  },
+  {
+    "name": "Shop::Wildberries::ProductsList",
+    "description": "Парсер списка товаров Wildberries"
+  },
+  {
+    "name": "Shop::Wildberries::Suggest",
+    "description": "Парсер поисковых подсказок Wildberries"
+  },
+  {
+    "name": "Shop::Yandex::Market",
+    "description": "Парсер Яндекс.Маркет"
+  },
+  {
+    "name": "Social::Instagram::Geo",
+    "description": "Парсер постов в Instagram в указанной локации"
+  },
+  {
+    "name": "Social::Instagram::Post",
+    "description": "Парсер данных о постах в Instagram"
+  },
+  {
+    "name": "Social::Instagram::Profile",
+    "description": "Парсер данных из профилей в Instagram"
+  },
+  {
+    "name": "Social::Instagram::Tag",
+    "description": "Парсер постов по тегам в Instagram"
+  },
+  {
+    "name": "Telegram::GroupScraper",
+    "description": "Парсер данных из публичных групп в Телеграм"
+  },
+  {
+    "name": "Util::AntiGate",
+    "description": "Распознавание каптчи через сервис AntiGate"
+  },
+  {
+    "name": "Util::ReCaptcha2",
+    "description": "Распознавание рекаптчи от ресурсов Anti-captcha.com, Rucaptcha.com, Capmonster, Capmonster.cloud, Xevil, 2captcha, R.I.P.captcha"
+  },
+  {
+    "name": "Util::YandexRecognize",
+    "description": "Распознавание каптчи от Yandex"
+  }
+]
